@@ -1,16 +1,9 @@
 {
   "enabledPlugins": {
-    "dynamo-skills@dynamo-skills": true,
+    "dynamo-skills@dynamo-agent-plugins": true,
     "dynamo-dotnet@dynamo-agent-plugins": true
   },
   "extraKnownMarketplaces": {
-    "dynamo-skills": {
-      "source": {
-        "source": "github",
-        "repo": "DynamoDS/skills"
-      },
-      "autoUpdate": true
-    },
     "dynamo-agent-plugins": {
       "source": {
         "source": "github",
